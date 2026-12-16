@@ -1,0 +1,67 @@
+brand,recipe,species,life_stage,sterilised,grain_free,price_per_kg_eur,subscription_price_per_kg_eur,daily_cost_eur,merchants,price_date
+Ultima,Stérilisé Adulte avec du Saumon,cat,adult,true,false,3.17,,,Maxi Zoo,2026-12-16
+Ultima,Medium-Maxi Adulte avec du Poulet,dog,adult,,false,3.87,,,Maxi Zoo,2026-12-16
+Ultima,Medium-Maxi Light avec du Poulet,dog,adult,,false,3.87,,,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Super Premium chien actif,dog,,,false,3.91,3.52,1.01,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chien de grande taille (plus de 30 kg),dog,adult,,false,3.91,3.52,1.07,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chien de taille moyenne (10 à 30 kg),dog,adult,,false,3.91,3.52,1.08,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chiot de grande taille (adulte plus de 30 kg),dog,junior,,false,3.91,3.52,,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chiot de petite et moyenne taille (adulte moins de 30 kg),dog,junior,,false,3.91,3.52,,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium Light chien stérilisé / surpoids,dog,adult,true,false,3.99,3.59,1.17,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chien agneau et riz,dog,adult,,false,3.99,3.59,1.09,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chien digestion sensible,dog,adult,,false,3.99,3.59,1.09,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chiot toutes tailles agneau et riz,dog,junior,,false,3.99,3.59,,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chien saumon et riz,dog,adult,,false,4.08,3.67,1.13,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Care Light chien adulte stérilisé / surpoids au poulet,dog,adult,true,false,4.58,4.12,1.39,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium chien de petite taille (jusqu'à 10 kg),dog,adult,,false,4.61,4.15,1.17,Ultra Premium Direct,2026-12-16
+Royal Canin,Medium Adult,dog,adult,,false,4.67,,,Maxi Zoo,2026-12-16
+Ultima,Petit Adulte avec du Poulet,dog,adult,,false,4.76,,,Maxi Zoo,2026-12-16
+Purina ONE,Chat Stérilisé au Poulet,cat,adult,true,false,4.93,,,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Care chien senior 7 ans et plus au poulet,dog,senior,,false,4.99,4.49,1.47,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Light chat stérilisé poulet et riz,cat,,true,false,4.99,4.49,0.26,Ultra Premium Direct,2026-12-16
+Purina ONE,Chat Stérilisé au Saumon et au Blé,cat,adult,true,false,5,,,Maxi Zoo,2026-12-16
+Ultima,Stérilisé Adulte avec du Poulet,cat,adult,true,false,5.2,,,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Sans céréales Light chien stérilisé / surpoids,dog,,true,true,5.24,4.72,1.54,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales Original chien adulte,dog,adult,,true,5.24,4.72,1.34,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales au poulet frais chien adulte,dog,adult,,true,5.24,4.72,1.43,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales au poulet frais chiot,dog,junior,,true,5.24,4.72,,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales chien digestion sensible à l'agneau,dog,,,true,5.24,4.72,1.43,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales chiot digestion sensible,dog,junior,,true,5.24,4.72,,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Super Premium Light chien stérilisé de petite taille (moins de 10 kg),dog,adult,true,false,5.27,4.74,1.55,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Care hypoallergénique chien au poisson,dog,adult,,false,5.32,4.79,1.48,Ultra Premium Direct,2026-12-16
+Purina ONE,Chat Adulte au Poulet et aux Céréales,cat,adult,,false,5.43,,,Maxi Zoo,2026-12-16
+Ultima,Petit Junior avec du Poulet,dog,junior,,false,5.55,,,Maxi Zoo,2026-12-16
+Ultima,Petit Senior avec du Poulet,dog,senior,,false,5.55,,,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Care digestion chien au canard,dog,,,true,5.58,5.02,1.57,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales au saumon frais chien adulte,dog,adult,,true,5.66,5.09,1.58,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales au saumon frais chiot,dog,junior,,true,5.66,5.09,,Ultra Premium Direct,2026-12-16
+Royal Canin,Mini Adult,dog,adult,,false,5.81,,1.54,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Care peau et pelage chien au saumon,dog,,,true,5.99,5.39,1.59,Ultra Premium Direct,2026-12-16
+Purina ONE,Spécial Chat à l'appétit difficile au Cabillaud et à la Truite,cat,,,false,6.19,,,Maxi Zoo,2026-12-16
+Purina ONE,Chat Light en Surpoids au Poulet et au Blé,cat,adult,,false,6.33,,,Maxi Zoo,2026-12-16
+Purina ONE,Chat Senior 11 ans et + au Poulet et aux Céréales,cat,senior,,false,6.33,,,Maxi Zoo,2026-12-16
+Royal Canin,Medium Digestive Care,dog,adult,,false,6.58,,1.72,Maxi Zoo,2026-12-16
+Royal Canin,Maxi Dermacomfort,dog,adult,,false,6.67,,,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Sans céréales au saumon frais chien de petite taille (moins de 10 kg),dog,adult,,true,6.7,6.03,1.79,Ultra Premium Direct,2026-12-16
+Royal Canin,Mini Puppy,dog,junior,,false,6.81,,,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Sans céréales chat adulte activité normale,cat,adult,false,true,6.84,6.16,0.32,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales chat adulte stérilisé ou d'intérieur,cat,adult,true,true,6.84,6.16,0.34,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales au poulet frais chat stérilisé,cat,adult,true,true,6.99,6.29,0.36,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Sans céréales chat stérilisé au saumon,cat,adult,true,true,6.99,6.29,0.37,Ultra Premium Direct,2026-12-16
+Royal Canin,Mini Digestive Care,dog,adult,,false,7.21,,1.76,Maxi Zoo,2026-12-16
+Royal Canin,Mini Sterilised,dog,adult,true,false,7.31,,2.2,Maxi Zoo,2026-12-16
+Royal Canin,Sterilised 37,cat,adult,true,false,7.7,,0.43,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Care Light chat stérilisé,cat,,true,false,7.98,7.18,0.46,Ultra Premium Direct,2026-12-16
+Ultra Premium Direct,Care Senior 7+ chat stérilisé,cat,senior,true,true,7.98,7.18,0.41,Ultra Premium Direct,2026-12-16
+Royal Canin,Maxi Digestive Care,dog,adult,,false,8,,2.14,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Care Urinary chat stérilisé,cat,adult,true,false,8.38,7.54,0.42,Ultra Premium Direct,2026-12-16
+Royal Canin,Kitten,cat,junior,,false,9.2,,,Maxi Zoo,2026-12-16
+Royal Canin,Indoor Long Hair,cat,adult,,false,9.45,,,Maxi Zoo,2026-12-16
+Edgard & Cooper,Croquettes chat adulte sans céréales au poulet frais,cat,adult,,true,9.6,,0.46,Maxi Zoo,2026-12-16
+Edgard & Cooper,Croquettes chat adulte sans céréales au saumon frais,cat,adult,,true,9.6,,0.45,Maxi Zoo,2026-12-16
+Royal Canin,Fit 32,cat,adult,,false,10.12,,,Maxi Zoo,2026-12-16
+Ultra Premium Direct,Sans céréales chaton,cat,junior,,true,10.3,9.27,,Ultra Premium Direct,2026-12-16
+Royal Canin,Light Weight Care,cat,adult,,false,11,,,Maxi Zoo,2026-12-16
+Royal Canin,Urinary Care,cat,adult,,false,12.12,,,Maxi Zoo,2026-12-16
+Edgard & Cooper,Croquettes chat senior sans céréales au poulet et dinde,cat,senior,,true,12.9,,0.62,Maxi Zoo,2026-12-16
+Royal Canin,Indoor 27,cat,adult,,false,13.12,,0.66,Maxi Zoo,2026-12-16

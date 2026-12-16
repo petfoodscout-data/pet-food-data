@@ -1,0 +1,67 @@
+﻿marque;recette;animal;age;sterilise;sans_cereales;prix_kilo_eur;prix_kilo_abonnement_eur;cout_jour_eur;marchands;releve
+Ultima;Stérilisé Adulte avec du Saumon;chat;adult;oui;non;3,17;;;Maxi Zoo;2026-12-16
+Ultima;Medium-Maxi Adulte avec du Poulet;chien;adult;;non;3,87;;;Maxi Zoo;2026-12-16
+Ultima;Medium-Maxi Light avec du Poulet;chien;adult;;non;3,87;;;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Super Premium chien actif;chien;;;non;3,91;3,52;1,01;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chien de grande taille (plus de 30 kg);chien;adult;;non;3,91;3,52;1,07;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chien de taille moyenne (10 à 30 kg);chien;adult;;non;3,91;3,52;1,08;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chiot de grande taille (adulte plus de 30 kg);chien;junior;;non;3,91;3,52;;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chiot de petite et moyenne taille (adulte moins de 30 kg);chien;junior;;non;3,91;3,52;;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium Light chien stérilisé / surpoids;chien;adult;oui;non;3,99;3,59;1,17;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chien agneau et riz;chien;adult;;non;3,99;3,59;1,09;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chien digestion sensible;chien;adult;;non;3,99;3,59;1,09;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chiot toutes tailles agneau et riz;chien;junior;;non;3,99;3,59;;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chien saumon et riz;chien;adult;;non;4,08;3,67;1,13;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Care Light chien adulte stérilisé / surpoids au poulet;chien;adult;oui;non;4,58;4,12;1,39;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium chien de petite taille (jusqu'à 10 kg);chien;adult;;non;4,61;4,15;1,17;Ultra Premium Direct;2026-12-16
+Royal Canin;Medium Adult;chien;adult;;non;4,67;;;Maxi Zoo;2026-12-16
+Ultima;Petit Adulte avec du Poulet;chien;adult;;non;4,76;;;Maxi Zoo;2026-12-16
+Purina ONE;Chat Stérilisé au Poulet;chat;adult;oui;non;4,93;;;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Care chien senior 7 ans et plus au poulet;chien;senior;;non;4,99;4,49;1,47;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Light chat stérilisé poulet et riz;chat;;oui;non;4,99;4,49;0,26;Ultra Premium Direct;2026-12-16
+Purina ONE;Chat Stérilisé au Saumon et au Blé;chat;adult;oui;non;5;;;Maxi Zoo;2026-12-16
+Ultima;Stérilisé Adulte avec du Poulet;chat;adult;oui;non;5,2;;;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Sans céréales Light chien stérilisé / surpoids;chien;;oui;oui;5,24;4,72;1,54;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales Original chien adulte;chien;adult;;oui;5,24;4,72;1,34;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales au poulet frais chien adulte;chien;adult;;oui;5,24;4,72;1,43;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales au poulet frais chiot;chien;junior;;oui;5,24;4,72;;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales chien digestion sensible à l'agneau;chien;;;oui;5,24;4,72;1,43;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales chiot digestion sensible;chien;junior;;oui;5,24;4,72;;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Super Premium Light chien stérilisé de petite taille (moins de 10 kg);chien;adult;oui;non;5,27;4,74;1,55;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Care hypoallergénique chien au poisson;chien;adult;;non;5,32;4,79;1,48;Ultra Premium Direct;2026-12-16
+Purina ONE;Chat Adulte au Poulet et aux Céréales;chat;adult;;non;5,43;;;Maxi Zoo;2026-12-16
+Ultima;Petit Junior avec du Poulet;chien;junior;;non;5,55;;;Maxi Zoo;2026-12-16
+Ultima;Petit Senior avec du Poulet;chien;senior;;non;5,55;;;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Care digestion chien au canard;chien;;;oui;5,58;5,02;1,57;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales au saumon frais chien adulte;chien;adult;;oui;5,66;5,09;1,58;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales au saumon frais chiot;chien;junior;;oui;5,66;5,09;;Ultra Premium Direct;2026-12-16
+Royal Canin;Mini Adult;chien;adult;;non;5,81;;1,54;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Care peau et pelage chien au saumon;chien;;;oui;5,99;5,39;1,59;Ultra Premium Direct;2026-12-16
+Purina ONE;Spécial Chat à l'appétit difficile au Cabillaud et à la Truite;chat;;;non;6,19;;;Maxi Zoo;2026-12-16
+Purina ONE;Chat Light en Surpoids au Poulet et au Blé;chat;adult;;non;6,33;;;Maxi Zoo;2026-12-16
+Purina ONE;Chat Senior 11 ans et + au Poulet et aux Céréales;chat;senior;;non;6,33;;;Maxi Zoo;2026-12-16
+Royal Canin;Medium Digestive Care;chien;adult;;non;6,58;;1,72;Maxi Zoo;2026-12-16
+Royal Canin;Maxi Dermacomfort;chien;adult;;non;6,67;;;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Sans céréales au saumon frais chien de petite taille (moins de 10 kg);chien;adult;;oui;6,7;6,03;1,79;Ultra Premium Direct;2026-12-16
+Royal Canin;Mini Puppy;chien;junior;;non;6,81;;;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Sans céréales chat adulte activité normale;chat;adult;non;oui;6,84;6,16;0,32;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales chat adulte stérilisé ou d'intérieur;chat;adult;oui;oui;6,84;6,16;0,34;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales au poulet frais chat stérilisé;chat;adult;oui;oui;6,99;6,29;0,36;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Sans céréales chat stérilisé au saumon;chat;adult;oui;oui;6,99;6,29;0,37;Ultra Premium Direct;2026-12-16
+Royal Canin;Mini Digestive Care;chien;adult;;non;7,21;;1,76;Maxi Zoo;2026-12-16
+Royal Canin;Mini Sterilised;chien;adult;oui;non;7,31;;2,2;Maxi Zoo;2026-12-16
+Royal Canin;Sterilised 37;chat;adult;oui;non;7,7;;0,43;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Care Light chat stérilisé;chat;;oui;non;7,98;7,18;0,46;Ultra Premium Direct;2026-12-16
+Ultra Premium Direct;Care Senior 7+ chat stérilisé;chat;senior;oui;oui;7,98;7,18;0,41;Ultra Premium Direct;2026-12-16
+Royal Canin;Maxi Digestive Care;chien;adult;;non;8;;2,14;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Care Urinary chat stérilisé;chat;adult;oui;non;8,38;7,54;0,42;Ultra Premium Direct;2026-12-16
+Royal Canin;Kitten;chat;junior;;non;9,2;;;Maxi Zoo;2026-12-16
+Royal Canin;Indoor Long Hair;chat;adult;;non;9,45;;;Maxi Zoo;2026-12-16
+Edgard & Cooper;Croquettes chat adulte sans céréales au poulet frais;chat;adult;;oui;9,6;;0,46;Maxi Zoo;2026-12-16
+Edgard & Cooper;Croquettes chat adulte sans céréales au saumon frais;chat;adult;;oui;9,6;;0,45;Maxi Zoo;2026-12-16
+Royal Canin;Fit 32;chat;adult;;non;10,12;;;Maxi Zoo;2026-12-16
+Ultra Premium Direct;Sans céréales chaton;chat;junior;;oui;10,3;9,27;;Ultra Premium Direct;2026-12-16
+Royal Canin;Light Weight Care;chat;adult;;non;11;;;Maxi Zoo;2026-12-16
+Royal Canin;Urinary Care;chat;adult;;non;12,12;;;Maxi Zoo;2026-12-16
+Edgard & Cooper;Croquettes chat senior sans céréales au poulet et dinde;chat;senior;;oui;12,9;;0,62;Maxi Zoo;2026-12-16
+Royal Canin;Indoor 27;chat;adult;;non;13,12;;0,66;Maxi Zoo;2026-12-16
